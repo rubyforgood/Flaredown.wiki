@@ -1,4 +1,6 @@
- bundle exec rake middleware
+` bundle exec rake middleware`
+
+```
 use Rack::Cors
 use Rack::Sendfile
 use ActionDispatch::Static
@@ -26,4 +28,4 @@ use Rack::ETag
 use Warden::Manager
 use Bullet::Rack
 use OmniAuth::Strategies::Facebook
-run Flaredown::Application.routes
+run Flaredown::Application.routes```
