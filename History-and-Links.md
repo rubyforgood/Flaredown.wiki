@@ -21,5 +21,9 @@
 - [Recommendation on Tumblr](https://canmom.tumblr.com/post/100681417717/flaredown-decode-your-chronic-illness)
 
 ### Data Analyses
-- [Exploratory Analysis](https://www.kaggle.com/ultron2412/flaredown-data-exploratory-analysis)
-- [Exploratory Analysis](https://www.kaggle.com/doughersak/flaredown-initial-analysis)
+- [Kaggle Exploratory Analysis](https://www.kaggle.com/ultron2412/flaredown-data-exploratory-analysis)
+- [Kaggle Initial Analysis](https://www.kaggle.com/doughersak/flaredown-initial-analysis)
+
+### Prod metrics
+
+- [Profiles created per day (heroku)](https://data.heroku.com/dataclips/zfmeyakifxmxcuftfumwcqarnbee)
