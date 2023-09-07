@@ -1,6 +1,8 @@
 prod: https://flaredown.com/
 
-staging: https://flaredown-staging-api-fc0ece27610a.herokuapp.com/
+staging: 
+- backend (api) https://flaredown-staging-api-fc0ece27610a.herokuapp.com/
+- frontend (useful!)  https://flaredown-staging-webapp-749110b0a96e.herokuapp.com/
 
 deploy process: 
 1. make PR
