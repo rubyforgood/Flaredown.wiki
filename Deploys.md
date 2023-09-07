@@ -1,6 +1,6 @@
 prod: https://flaredown.com/
 
-staging: TODO JP add links
+staging: https://flaredown-staging-api-fc0ece27610a.herokuapp.com/
 
 deploy process: 
 1. make PR
