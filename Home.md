@@ -1,4 +1,4 @@
-
+staging: https://flaredown-staging-webapp-749110b0a96e.herokuapp.com/
 
 New accounts created in the last month: https://data.heroku.com/dataclips/rkziqoqfowqlcggqjpooyfvozzva
 `select count(*) from public.users where created_at > 'now'::timestamp - '1 month'::interval;`
