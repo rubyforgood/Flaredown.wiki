@@ -1,4 +1,9 @@
-staging: https://flaredown-staging-webapp-749110b0a96e.herokuapp.com/
+2024Q1
+- staging: https://flaredown-staging-webapp-749110b0a96e.herokuapp.com/
+- most chatter is in github-owned OSS program slack https://flaredownworkspace.slack.com/archives/C05JHSP2NTC
+
+
+Previous: 
 
 New accounts created in the last month: https://data.heroku.com/dataclips/rkziqoqfowqlcggqjpooyfvozzva
 `select count(*) from public.users where created_at > 'now'::timestamp - '1 month'::interval;`
