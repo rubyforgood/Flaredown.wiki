@@ -1,3 +1,9 @@
+2026Q3
+* new r4g high volume contributor getting started!
+* closed stale PRs - feel free to re-open and carry forward, or fork
+* dependabot at https://github.com/rubyforgood/Flaredown/network/updates
+
+
 2024Q1
 - staging: https://flaredown-staging-webapp-749110b0a96e.herokuapp.com/
 - most chatter is in github-owned OSS program slack https://flaredownworkspace.slack.com/archives/C05JHSP2NTC
