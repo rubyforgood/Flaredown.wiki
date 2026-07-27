@@ -14,7 +14,7 @@ Previous:
 New accounts created in the last month: https://data.heroku.com/dataclips/rkziqoqfowqlcggqjpooyfvozzva
 `select count(*) from public.users where created_at > 'now'::timestamp - '1 month'::interval;`
 
-Logins in the last month: https://data.heroku.com/dataclips/zlfykfedmvadblpqgfdbugiccryy
+Logins in the last month: https://data.heroku.com/dataclips/ zlfykfedmvadblpqgfdbugiccryy
 `select count(*) from public.users where Current_sign_in_at > 'now'::timestamp - '1 month'::interval;`
 
 
